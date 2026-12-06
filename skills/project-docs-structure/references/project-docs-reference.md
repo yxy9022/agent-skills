@@ -32,7 +32,7 @@
 | `specs/<NNN>-<slug>/` | 一个功能的闭环 | 开发期可改，上线冻结并归档 |
 | `product/` | 全局范围与验收 | 现状型 |
 | `design/` | 界面规格 | 现状型 |
-| `architecture/` | 系统现状 | 现状型；只写已实施的部分 |
+| `architecture/` | 系统现状与跨功能设计 | 现状型；可含设计，但须标状态并区分已实施／未实施 |
 | `decisions/` | 决策与否决理由 | 只追加 |
 | `guides/` | 操作步骤 | 现状型；命令变化即更新 |
 | `reference/` | 可查询事实 | 现状型；尽量与代码或契约对齐 |
@@ -54,7 +54,7 @@
 
 | 档位 | 含义 | 归属 |
 | --- | --- | --- |
-| 现状型 | 描述现在是什么，随实现更新 | `product/`、`design/`、`architecture/`、`guides/`、`reference/`、`AGENTS.md` |
+| 现状型 | 描述现在是什么，随实现更新；`architecture/` 可另含设计但须标状态 | `product/`、`design/`、`architecture/`、`guides/`、`reference/`、`AGENTS.md` |
 | 只追加 | 写完不改；被推翻时新建一篇并互相链接 | `decisions/` |
 | 冻结 | 完成后不再编辑、不重命名 | `archive/` |
 
