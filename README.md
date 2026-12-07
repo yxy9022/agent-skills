@@ -89,7 +89,9 @@ node scripts/skill.js unlink <name> <项目根目录>   # 移除该链接
 
 | 技能 | 分类 | 用途 |
 | --- | --- | --- |
+| [project-bootstrap](skills/project-bootstrap/SKILL.md) | AI 项目开发 | 从想法到产品范围、路线图、MVP 规格的启动流程 |
 | [project-docs-structure](skills/project-docs-structure/SKILL.md) | AI 项目开发 | 建立或整理项目文档目录：分类、命名、生命周期与检查 |
+| [doc-sync-after-change](skills/doc-sync-after-change/SKILL.md) | AI 项目开发 | 修复或实现完成后把变更与修复同步到 docs：映射、回写、校验与报告 |
 
 ## 约定
 
